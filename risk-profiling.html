@@ -1,0 +1,72 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Risk Profile Questionnaire | S M DHOLE WEALTH MANAGEMENT</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <img src="/logo.jpeg" alt="S M Dhole Wealth Management Logo" style="height:40px; width:auto; border-radius:4px;">
+        <div><div class="brand-title">S M DHOLE WEALTH MANAGEMENT</div><div class="brand-tag">AMFI Registered MFD</div></div>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="calculator.html">SIP Calculator</a></li>
+        <li><a href="risk-profiling.html" class="active">Risk Profile</a></li>
+        <li><a href="commission-disclosures.html">Disclosures</a></li>
+        <li><a href="grievance.html">Grievance</a></li>
+      </ul>
+      <a href="index.html#contact" class="nav-btn">Investor Desk</a>
+      <button class="menu-btn" id="menuToggle" aria-label="Toggle Menu"><i class="bi bi-list"></i></button>
+    </div>
+  </nav>
+
+  <section class="page-hero">
+    <div class="container">
+      <div class="section-kicker">Investor Self-Evaluation</div>
+      <h1>Risk Tolerance Questionnaire</h1>
+      <p style="color:var(--ink-2);">Determine your indicative risk profile based on time horizon and market volatility comfort.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container" style="max-width:740px;">
+      <form id="riskProfileForm" class="box">
+        <div class="form-group">
+          <label>1. Investment Time Horizon</label>
+          <select>
+            <option value="1">Under 1 year</option>
+            <option value="2">1 – 3 years</option>
+            <option value="3">3 – 5 years</option>
+            <option value="5">5+ years</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>2. Return &amp; Volatility Preference</label>
+          <select>
+            <option value="1">Stability with minimal fluctuation</option>
+            <option value="3">Balanced growth with moderate fluctuation</option>
+            <option value="5">Long-term appreciation with higher market fluctuation</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>3. Reaction to Temporary Portfolio Drawdown</label>
+          <select>
+            <option value="1">Redeem immediately</option>
+            <option value="3">Stay invested and observe</option>
+            <option value="5">Continue SIPs across market cycles</option>
+          </select>
+        </div>
+        <button type="submit" class="btn-primary">Check Indicative Category</button>
+        <div id="riskResult" style="display:none; margin-top:18px; padding:14px; background:var(--bg-muted); border:1px solid var(--border); border-radius:6px;"></div>
+      </form>
+    </div>
+  </section>
+  <script type="module" src="main.js"></script>
+</body>
+</html>
